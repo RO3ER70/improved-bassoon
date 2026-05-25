@@ -1,12 +1,14 @@
 {
-  "name": "whatsapp-bot-inmobiliaria",
-  "version": "1.0.0",
-  "description": "Bot de WhatsApp para inmobiliaria con IA",
+  "name": "bots-inmobiliaria",
+  "version": "2.0.0",
+  "description": "Bots de WhatsApp y TikTok para asesor inmobiliario con IA",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "start": "node index.js",
-    "dev": "node --watch index.js"
+    "dev": "node --watch index.js",
+    "tiktok": "node tiktok-bot.js",
+    "tiktok:dev": "node --watch tiktok-bot.js"
   },
   "dependencies": {
     "express": "^4.18.2",
